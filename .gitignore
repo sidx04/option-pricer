@@ -1,0 +1,52 @@
+# --- Build & Compiled Files ---
+build/
+Build/
+build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# --- CMake ---
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# --- IDE / Editor Specific ---
+.vscode/
+.idea/
+*.user
+*.suo
+*.workspace
+*.sln
+*.filters
+.DS_Store
+
+# --- Data & Output Files (Common in Quant) ---
+# Ignore raw data, backtest results, and logs
+data/
+input/*.csv
+input/*.csv.gz
+output/
+results/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# --- Package Management ---
+vcpkg_installed/
+.conan/
+
+# --- Environment ---
+.env
+.venv
