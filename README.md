@@ -14,7 +14,7 @@ make -j
 Probability Distribution Function (PDF):
 
 ```math
-\Phi(x)=\frac{1}{\sqrt{2\pi}}e^{-x^2/2}
+\phi(x)=\frac{1}{\sqrt{2\pi}}e^{-x^2/2}
 ```
 
 Cumulative Distribution Function (CDF):
