@@ -18,7 +18,7 @@ namespace op::math
     // Standard Normal CDF Φ(x)
     inline Real normal_cdf(Real x) noexcept
     {
-        return 0.5 * (1.0 + std::erfc(x * INV_SQRT_2));
+        return 0.5 * (1.0 + std::erf(x * INV_SQRT_2));
     }
 
     // Complementary CDF 1 - Φ(x)

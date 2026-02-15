@@ -1,10 +1,12 @@
 cmake_minimum_required(VERSION 3.16)
 
-project(option_pricer VERSION 1.0 PROJECT_DESCRIPTION "Option Pricing Library" ENABLED_LANGUAGES C CXX)
+project(option_pricer VERSION 1.0 LANGUAGES C CXX)
 
 option(BUILD_TESTS "Build unit tests" ON)
 option(BUILD_BENCHMARKS "Build benchmarks" ON)
 option(BUILD_SHARED_LIBS "Build shared libraries" ON)
+
+set(PROJECT_DESCRIPTION "Option Pricing Library")
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
